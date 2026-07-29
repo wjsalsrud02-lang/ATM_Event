@@ -1,0 +1,369 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:"Noto Sans KR",sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#0047ab,#0a1d56);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+
+.atm{
+
+    width:480px;
+    background:white;
+    border-radius:20px;
+    box-shadow:0 20px 50px rgba(0,0,0,.35);
+    overflow:hidden;
+
+}
+
+.screen{
+
+    display:none;
+    min-height:700px;
+    padding:40px;
+
+}
+
+.screen.active{
+
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+
+}
+
+.logo h1{
+
+    font-size:70px;
+    color:#0047ab;
+    margin-bottom:10px;
+
+}
+
+.logo p{
+
+    color:#666;
+    font-size:22px;
+    margin-bottom:80px;
+
+}
+
+h2{
+
+    margin-bottom:35px;
+    color:#222;
+    text-align:center;
+
+}
+
+.main-btn{
+
+    width:260px;
+    height:65px;
+
+    background:#005eff;
+    color:white;
+
+    border:none;
+
+    border-radius:12px;
+
+    font-size:24px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.main-btn:hover{
+
+    background:#0047c8;
+    transform:scale(1.03);
+
+}
+
+#passwordInput{
+
+    width:240px;
+
+    height:60px;
+
+    text-align:center;
+
+    font-size:34px;
+
+    margin-bottom:30px;
+
+    border:3px solid #005eff;
+
+    border-radius:10px;
+
+    letter-spacing:12px;
+
+}
+
+.keypad{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,90px);
+
+    gap:15px;
+
+    justify-content:center;
+
+}
+
+.keypad button{
+
+    width:90px;
+
+    height:70px;
+
+    border:none;
+
+    border-radius:12px;
+
+    font-size:28px;
+
+    cursor:pointer;
+
+    background:#ececec;
+
+    transition:.2s;
+
+}
+
+.keypad button:hover{
+
+    background:#d7d7d7;
+    transform:translateY(-2px);
+
+}
+
+.clear{
+
+    background:#ff5757 !important;
+
+    color:white;
+
+}
+
+.clear:hover{
+
+    background:#e33939 !important;
+
+}
+
+.ok{
+
+    background:#005eff !important;
+
+    color:white;
+
+}
+
+.ok:hover{
+
+    background:#0048d3 !important;
+
+}
+
+.loader{
+
+    width:70px;
+
+    height:70px;
+
+    border:8px solid #ddd;
+
+    border-top:8px solid #005eff;
+
+    border-radius:50%;
+
+    animation:spin 1s linear infinite;
+
+    margin-bottom:35px;
+
+}
+
+@keyframes spin{
+
+    from{
+
+        transform:rotate(0deg);
+
+    }
+
+    to{
+
+        transform:rotate(360deg);
+
+    }
+
+}
+
+.card-slot{
+
+    width:300px;
+
+    height:20px;
+
+    background:#444;
+
+    border-radius:30px;
+
+    margin:60px 0;
+
+    position:relative;
+
+    overflow:hidden;
+
+}
+
+.card-image{
+
+    position:absolute;
+
+    top:-130px;
+
+    left:50%;
+
+    transform:translateX(-50%);
+
+    font-size:90px;
+
+    transition:1s;
+
+}
+
+.card-image.insert{
+
+    top:-5px;
+
+}
+
+.money-box{
+
+    width:320px;
+
+    margin:40px 0;
+
+    padding:30px;
+
+    background:#eef6ff;
+
+    border-radius:20px;
+
+    text-align:center;
+
+    animation:pop .6s;
+
+}
+
+.money-box h3{
+
+    color:#555;
+
+    margin-bottom:15px;
+
+}
+
+.money{
+
+    font-size:48px;
+
+    color:#007800;
+
+    font-weight:bold;
+
+}
+
+@keyframes pop{
+
+    from{
+
+        transform:scale(.6);
+
+        opacity:0;
+
+    }
+
+    to{
+
+        transform:scale(1);
+
+        opacity:1;
+
+    }
+
+}
+
+#finish h1{
+
+    color:#ff9800;
+
+    font-size:48px;
+
+    margin-bottom:25px;
+
+}
+
+#finish h2{
+
+    font-size:28px;
+
+    line-height:1.5;
+
+}
+
+@media(max-width:550px){
+
+.atm{
+
+    width:95%;
+
+}
+
+.screen{
+
+    padding:25px;
+
+}
+
+.keypad{
+
+    grid-template-columns:repeat(3,80px);
+
+}
+
+.keypad button{
+
+    width:80px;
+
+    height:65px;
+
+}
+
+.main-btn{
+
+    width:220px;
+
+}
+
+.money{
+
+    font-size:40px;
+
+}
+
+}
