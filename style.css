@@ -31,6 +31,10 @@ body{
 
 }
 
+.screen h2{
+    margin-bottom: 10px;
+}
+
 .screen.active{
 
     display:flex;
@@ -40,28 +44,41 @@ body{
 
 }
 
-.logo h1{
+.logo{
+    text-align:center;
+}
 
+.logo h1{
     font-size:70px;
     color:#0047ab;
-    margin-bottom:10px;
-
+    margin-bottom:8px;
 }
 
-.logo p{
-
-    color:#666;
+.welcome{
     font-size:22px;
-    margin-bottom:80px;
-
+    color:#777;
+    margin-bottom:35px;
 }
 
-h2{
+.greeting{
+    width:320px;
+    padding:22px;
+    background:#f8fbff;
+    border:2px solid #dce9ff;
+    border-radius:18px;
+    margin:0 auto 45px;
+    box-shadow:0 8px 20px rgba(0,94,255,.08);
+}
 
-    margin-bottom:35px;
-    color:#222;
-    text-align:center;
+.greeting h3{
+    color:#0047ab;
+    font-size:24px;
+    margin-bottom:10px;
+}
 
+.greeting p{
+    color:#666;
+    font-size:17px;
 }
 
 .main-btn{
@@ -71,6 +88,7 @@ h2{
 
     background:#005eff;
     color:white;
+    text-align: center;
 
     border:none;
 
@@ -319,8 +337,10 @@ h2{
 }
 
 #finish h2{
+    margin-top: 20px;
 
-    font-size:28px;
+    font-size:22px;
+    text-align: center;
 
     line-height:1.5;
 
